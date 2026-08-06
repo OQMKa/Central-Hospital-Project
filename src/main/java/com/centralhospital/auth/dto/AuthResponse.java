@@ -1,5 +1,5 @@
 package com.centralhospital.auth.dto;
 
-public class AuthResponse {
+public record AuthResponse(String accessToken, String refreshToken, long expiresIn, UserResponse user) {
 
 }

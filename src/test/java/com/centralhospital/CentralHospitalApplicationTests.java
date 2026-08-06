@@ -1,13 +1,12 @@
-package com.example.demo;
+package com.centralhospital;
 
 import org.junit.jupiter.api.Test;
 import org.springframework.boot.test.context.SpringBootTest;
 
 @SpringBootTest
-class CentralhospitalApplicationTests {
+class CentralHospitalApplicationTests {
 
-	@Test
-	void contextLoads() {
-	}
-
+    @Test
+    void contextLoads() {
+    }
 }
